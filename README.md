@@ -1,3 +1,5 @@
+> **This project has moved** to [r-spring/utilities](https://github.com/r-spring/utilities/tree/main/decompilator), where new versions are made. This repository is read-only and stays here so that old links and downloads keep working.
+
 <p align="center">
 <a href="https://robertspring.ca"><img src="https://img.shields.io/badge/robertspring.ca-5B5BD6?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="My website: robertspring.ca"></a>
 <a href="https://buymeacoffee.com/r.spring"><img src="https://img.shields.io/badge/Buy_me_a_beer-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a beer"></a>
